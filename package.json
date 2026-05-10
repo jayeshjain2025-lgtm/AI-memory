@@ -1,0 +1,29 @@
+{
+  "name": "ai-project-memory",
+  "version": "0.1.0",
+  "description": "A lightweight multi-language architecture-memory generator for AI agents.",
+  "type": "module",
+  "bin": {
+    "ai-project-memory": "dist/src/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "init-memory": "tsx src/cli.ts init",
+    "update-memory": "tsx src/cli.ts update",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "ts-morph": "^25.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
